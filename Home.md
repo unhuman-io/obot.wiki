@@ -5,10 +5,10 @@ Design an in/outdoor mobile manipulating robot capable of autonomous navigation 
 
 Demonstrate best practices for robot prototyping. Design using obtainable parts and manufacturing tolerances. Design to be assembled by a person of average skill. 
 
-Robot project is open source such that robotics engineers can use, modify, and contribute as desired.
+Robot project is open source such that robotics engineers can use, modify, and contribute as desired. Extra space is provided in the through bore in the arm to enable running some cables with clean wire routing.
 
 ## Why
-Our group currently consists of 4 highly experienced electrical/mechanical/controls engineers that have been working on robotic hardware for 10's of years. We've found that robotic hardware robotic hardware requires either significted experience or significant time and iterations to design, tolerance, and control robotic hardware. We've also noticed that there is significant interest in the areas of non-industrial robotics but many groups have difficulty with implementation of the hardware. Difficulty with hardware slows progress and can lead to misleading results when implementing higher level control and AI. At the same time many groups have an interest in design ownership and are not interested in purchasing a platform over which they have little control. With this project we wish to make our hardware and control experience available at no cost in order to help as much as possible a growth in robotics.
+Our group currently consists of 4 highly experienced electrical/mechanical/controls engineers that have been working on robotic hardware for 10's of years. We've found that robotic hardware robotic hardware requires either significant experience or significant time and iterations to design, tolerance, and control robotic hardware. We've also noticed that there is significant interest in the areas of non-industrial robotics but many groups have difficulty with implementation of the hardware. Difficulty with hardware slows progress and can lead to misleading results when implementing higher level control and AI. At the same time many groups have an interest in design ownership and are not interested in purchasing a platform over which they have little control. With this project we wish to make our hardware and control experience available at no cost in order to help as much as possible a growth in robotics.
 
 
 ## Design targets
@@ -58,7 +58,10 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
 
 ## Electronics
 ![](https://github.com/unhuman-io/robot/blob/master/wiring_overview.svg)
-Possible wiring diagram. Horizontal connections to actuators are bore pass through. Ethernet cable to wrist not shown. It may be convenient to pass multiple usb cables through and reduce the number of hubs. I think 4 is the max number of hubs that can be daisy chained from the jetson PC. A single chassis/battery/digital ground shall be used to minimize noise. Though some thought may be necessary on this to maintain USB communication. In the past I’ve used isolated USB. The joint boards will be design with internal USB hub so they can be daisy chained as shown below.
+Possible wiring diagram. Horizontal connections to actuators are bore pass through. Ethernet cable to wrist not shown. It may be convenient to pass multiple usb cables through and reduce the number of hubs. I think 4 is the max number of hubs that can be daisy chained from the jetson PC. A single chassis/battery/digital ground shall be used to minimize noise. Though some thought may be necessary on this to maintain USB communication. In the past I’ve used isolated USB. The joint boards will be designed with internal USB hub so they can be daisy chained as shown below.
+![](https://github.com/unhuman-io/robot/blob/master/robot_wiring.svg)
 
+In order to run the arm requires only 4 conductors, 2 for USB high speed (480 Mbps), which are ideally shielded, and 2 power cables. 
 
-
+### Connectors
+The through bore in the arm allows for the pass through of some connectors. By selecting small connectors we can allow for crimping the cables outside the actuator and then assembling into the actuator. Connectors that will fit well are the Hirose DF52 for communication and DF61 for power.
