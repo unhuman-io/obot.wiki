@@ -3,7 +3,9 @@
 ## Goal
 Design an in/outdoor mobile manipulating robot capable of autonomous navigation with the ability to pick up small items. Precision/repeatability should be comparable to industrial robotics. Joint torque sensing to maintain human safety, and used to protect the robot for collisions.
 
-Demonstrate best practices for robot prototyping. Design using obtainable parts and manufacturing tolerances. Design to be assembled by a person of average skill.
+Demonstrate best practices for robot prototyping. Design using obtainable parts and manufacturing tolerances. Design to be assembled by a person of average skill. 
+
+Robot project is open source such that robotics engineers can use, modify, and contribute as desired.
 
 ## Why
 Our group currently consists of 4 highly experienced electrical/mechanical/controls engineers that have been working on robotic hardware for 10's of years. We've found that robotic hardware robotic hardware requires either significted experience or significant time and iterations to design, tolerance, and control robotic hardware. We've also noticed that there is significant interest in the areas of non-industrial robotics but many groups have difficulty with implementation of the hardware. Difficulty with hardware slows progress and can lead to misleading results when implementing higher level control and AI. At the same time many groups have an interest in design ownership and are not interested in purchasing a platform over which they have little control. With this project we wish to make our hardware and control experience available at no cost in order to help as much as possible a growth in robotics.
@@ -53,3 +55,10 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
     - Cartesian impedance control or
     - Inverse kinematics with joint torque limits
   - Higher level software TBD, currently I’m like at the NVidia jetbot as a starting point.
+
+## Electronics
+![](https://github.com/unhuman-io/robot/blob/master/wiring_overview.svg)
+Possible wiring diagram. Horizontal connections to actuators are bore pass through. Ethernet cable to wrist not shown. It may be convenient to pass multiple usb cables through and reduce the number of hubs. I think 4 is the max number of hubs that can be daisy chained from the jetson PC. A single chassis/battery/digital ground shall be used to minimize noise. Though some thought may be necessary on this to maintain USB communication. In the past I’ve used isolated USB. The joint boards will be design with internal USB hub so they can be daisy chained as shown below.
+
+
+
