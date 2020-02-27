@@ -1,4 +1,6 @@
-# Robot
+# Freebot
+
+![](https://github.com/unhuman-io/robot/blob/master/media/Render_04.PNG)
 
 ## Goal
 Design an in/outdoor mobile manipulating robot capable of autonomous navigation with the ability to pick up small items. Precision/repeatability should be comparable to industrial robotics. Joint torque sensing to maintain human safety, and used to protect the robot for collisions.
