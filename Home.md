@@ -58,6 +58,8 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
     - Inverse kinematics with joint torque limits
   - Higher level software TBD, currently I’m like at the NVidia jetbot as a starting point.
 
+![](https://drive.google.com/uc?id=15m6NIsVcDvp3QMIxY_uhNqSMkFouN-Hh)
+
 ## Electronics
 ![](https://github.com/unhuman-io/robot/blob/master/wiring_overview.svg)
 Possible wiring diagram. Horizontal connections to actuators are bore pass through. Ethernet cable to wrist not shown. It may be convenient to pass multiple usb cables through and reduce the number of hubs. I think 4 is the max number of hubs that can be daisy chained from the jetson PC. A single chassis/battery/digital ground shall be used to minimize noise. Though some thought may be necessary on this to maintain USB communication. In the past I’ve used isolated USB. The joint boards will be designed with internal USB hub so they can be daisy chained as shown below.
