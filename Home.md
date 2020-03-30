@@ -1,6 +1,6 @@
 # Freebot
 
-![](https://drive.google.com/uc?id=1EJtQCByz3-gbdcX_vAsgO6saOoEopEjw)
+![image1](https://drive.google.com/uc?id=1EJtQCByz3-gbdcX_vAsgO6saOoEopEjw)
 
 ## Goal
 Design an in/outdoor mobile manipulating robot capable of autonomous navigation with the ability to pick up small items. Precision/repeatability should be comparable to industrial robotics. Joint torque sensing to maintain human safety, and used to protect the robot for collisions.
@@ -58,7 +58,7 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
     - Inverse kinematics with joint torque limits
   - Higher level software TBD, currently I’m like at the NVidia jetbot as a starting point.
 
-![](https://drive.google.com/uc?id=15m6NIsVcDvp3QMIxY_uhNqSMkFouN-Hh)
+![image2](https://drive.google.com/uc?id=15m6NIsVcDvp3QMIxY_uhNqSMkFouN-Hh)
 
 ## Electronics
 ![](https://github.com/unhuman-io/robot/blob/master/wiring_overview.svg)
