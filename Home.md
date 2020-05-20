@@ -35,7 +35,7 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
   - Computer - Jetson nano
   - Approximate footprint 600 x 500 WxL
 - Arm
-  - Harmonic drive based design
+  - Harmonic Drive® based design
   - Possible tmotor or robodrive or Rozum?
   - Integrated module electronics
   - Integrated torque sensor
