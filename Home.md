@@ -36,7 +36,7 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
   - Approximate footprint 600 x 500 WxL
 - Arm
   - Harmonic Drive® based design
-  - Possible tmotor or robodrive or Rozum?
+  - Custom motor for best integration
   - Integrated module electronics
   - Integrated torque sensor
     - Capacitive for easy assembly
@@ -51,7 +51,7 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
 - Grip
   - Modular
 - Software
-  - Motor driver software as available here: https://github.com/unhuman-io/bort2
+  - Motor driver software as available here: https://github.com/unhuman-io/freebot-controller
   - Mid level software, custom 2 kHz realtime loop. TBD what libraries to use for dynamics
     - Gravity compensation
     - Cartesian impedance control or
