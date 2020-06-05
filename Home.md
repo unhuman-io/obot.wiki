@@ -74,4 +74,6 @@ The through bore in the arm allows for the pass through of some connectors. By s
 In order to have good compatibility with the Hirose connectors we can use PVC insulated wire, 22 AWG for power and 28 AWG for USB. The PVC insulated cable diameters that must pass through the bore are 2 x 1.3 mm and 2 x 0.8 mm (unshielded) or 1 x 3.2 mm (shielded). 
 
 ## Mechanical hardware design availability
-The mechanical hardware will be designed in solidworks and distributions will be available through google drive. In addition, the Autodesk Fusion 360 viewer is helpful for quick online viewing. Here is a sample of the robot shell: https://a360.co/3g13j6e
+The mechanical hardware will be designed in Solidworks and distributions will be available through Google Drive. In addition, the Autodesk Fusion 360 viewer is helpful for quick online viewing. Here is a sample of the robot shell: https://a360.co/3g13j6e. Note that this is just an early stage sketch, not detailed. Here is a sample of the wrist/elbow actuator: https://a360.co/2zX72ln. As of 6/2020, the actuator is fully detailed but this currently a pre release version. We have order parts for it for initial testing.
+
+![osa14 cross section](https://github.com/unhuman-io/freebot/blob/master/media/osa14_x.png)
