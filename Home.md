@@ -34,6 +34,7 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
   - Camera
   - Computer - Jetson nano
   - Approximate footprint 600 x 500 WxL
+  - Considering options to do 3 wheel with caster, or 2 wheel self balancing, with movable counterweight. The caster presents difficulty with getting stuck. The 2 wheel requires a counterweight to balance an outstretched arm, and some more challenging dynamics.
 - Arm
   - Harmonic Drive® based design
   - Custom motor for best integration
