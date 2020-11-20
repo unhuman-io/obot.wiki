@@ -53,7 +53,10 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
   - Modular
 - Software
   - Motor driver software as available here: https://github.com/unhuman-io/freebot-controller
-  - Mid level software, custom 2 kHz realtime loop. TBD what libraries to use for dynamics
+  - Mid level software, custom 2 kHz realtime loop. TBD what libraries to use for dynamics. Some 
+        initial work has been done using ROS, RBDL, and simulated joystick control in order to 
+        investigate camera locations and other kinematics here: 
+        https://github.com/unhuman-io/freebot-realtime
     - Gravity compensation
     - Cartesian impedance control or
     - Inverse kinematics with joint torque limits
