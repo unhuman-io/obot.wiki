@@ -69,7 +69,7 @@ Possible wiring diagram. Horizontal connections to actuators are bore pass throu
 In order to run the arm requires only 4 conductors, 2 for USB high speed (480 Mbps), which are ideally shielded, and 2 power cables. 
 
 ### Connectors
-The through bore in the arm allows for the pass through of some connectors. By selecting small connectors we can allow for crimping the cables outside the actuator and then assembling into the actuator. Connectors that will fit well are the Hirose DF52 for communication and DF61 for power. Inline connectors may also be used to ease disassembly and run larger gauge wire for long link runs. The crimps should be readily done for low cost with a multipurpose crimp tool such as the Engineer PAD-11.
+The through bore in the arm allows for the pass through of some connectors. By selecting small connectors we can allow for crimping the cables outside the actuator and then assembling into the actuator. Connectors that will fit well are the Hirose DF57 for communication and DF61 for power. Inline connectors may also be used to ease disassembly and run larger gauge wire for long link runs. The crimps should be readily done for low cost with a multipurpose crimp tool such as the Engineer PAD-11.
 
 ### Cables
 In order to have good compatibility with the Hirose connectors we can use PVC insulated wire, 22 AWG for power and 28 AWG for USB. The PVC insulated cable diameters that must pass through the bore are 2 x 1.3 mm and 2 x 0.8 mm (unshielded) or 1 x 3.2 mm (shielded). 
@@ -78,3 +78,8 @@ In order to have good compatibility with the Hirose connectors we can use PVC in
 The mechanical hardware will be designed in Solidworks and distributions will be available through Google Drive. In addition, the Autodesk Fusion 360 viewer is helpful for quick online viewing. Here is a sample of the robot shell: https://a360.co/3g13j6e. Note that this is just an early stage sketch, not detailed. Here is a sample of the wrist/elbow actuator: https://a360.co/2zX72ln. As of 6/2020, the actuator is fully detailed but this currently a pre release version. We have order parts for it for initial testing.
 
 ![osa14 cross section](https://github.com/unhuman-io/freebot/blob/main/media/osa14_x.png)
+
+### November 2020
+We've had actuator hardware for some time now. In general the tolerances came out pretty well for the price. Eventually there will be further discussion of the design and manufacturing process as we get closer to having a design that we're fully happy with. There is a custom motor in the smaller size actuator that appears to be performing well. Our main problem at this stage is that we designed for a unique motor encoder, namely to use a magnetic encoder to read the rotor magnets directly. This is giving some difficulty and we're planning on temporarily setting up the actuators with an external optical encoder, which can be used both to run the system and also test and calibrate the rotor magnet encoder. We still think that the rotor encoder will be a clear win with less parts.
+
+![actuator pictures](https://github.com/unhuman-io/freebot/blob/main/media/actuators.jpg)
