@@ -1,6 +1,6 @@
 # Freebot
 
-![image1](https://github.com/unhuman-io/robot/blob/master/render.png)
+![image1](https://github.com/unhuman-io/robot/blob/main/media/render.png)
 
 ## Goal
 Design an in/outdoor mobile manipulating robot capable of autonomous navigation with the ability to pick up small items. Precision/repeatability should be comparable to industrial robotics. Joint torque sensing to maintain human safety, and used to protect the robot for collisions.
@@ -59,12 +59,12 @@ Our group currently consists of 4 highly experienced electrical/mechanical/contr
     - Inverse kinematics with joint torque limits
   - Higher level software TBD, currently I’m like at the NVidia jetbot as a starting point.
 
-![image2](https://github.com/unhuman-io/robot/blob/master/freebot_both.png)
+![image2](https://github.com/unhuman-io/robot/blob/main/media/freebot_both.png)
 
 ## Electronics
-![](https://github.com/unhuman-io/robot/blob/master/wiring_overview.svg)
+![](https://github.com/unhuman-io/robot/blob/main/media/wiring_overview.svg)
 Possible wiring diagram. Horizontal connections to actuators are bore pass through. Ethernet cable to wrist not shown. It may be convenient to pass multiple usb cables through and reduce the number of hubs. I think 4 is the max number of hubs that can be daisy chained from the jetson PC. A single chassis/battery/digital ground shall be used to minimize noise. Though some thought may be necessary on this to maintain USB communication. In the past I’ve used isolated USB. The joint boards will be designed with internal USB hub so they can be daisy chained as shown below.
-![](https://github.com/unhuman-io/robot/blob/master/robot_wiring.svg)
+![](https://github.com/unhuman-io/robot/blob/main/media/robot_wiring.svg)
 
 In order to run the arm requires only 4 conductors, 2 for USB high speed (480 Mbps), which are ideally shielded, and 2 power cables. 
 
@@ -77,4 +77,4 @@ In order to have good compatibility with the Hirose connectors we can use PVC in
 ## Mechanical hardware design availability
 The mechanical hardware will be designed in Solidworks and distributions will be available through Google Drive. In addition, the Autodesk Fusion 360 viewer is helpful for quick online viewing. Here is a sample of the robot shell: https://a360.co/3g13j6e. Note that this is just an early stage sketch, not detailed. Here is a sample of the wrist/elbow actuator: https://a360.co/2zX72ln. As of 6/2020, the actuator is fully detailed but this currently a pre release version. We have order parts for it for initial testing.
 
-![osa14 cross section](https://github.com/unhuman-io/freebot/blob/master/media/osa14_x.png)
+![osa14 cross section](https://github.com/unhuman-io/freebot/blob/main/media/osa14_x.png)
