@@ -1,4 +1,4 @@
-# Freebot
+# Obot
 
 ![image1](https://github.com/unhuman-io/robot/blob/main/media/render.png)
 
